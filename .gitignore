@@ -1,0 +1,22 @@
+# Python basics
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.env
+bw_hana_validation-venv/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Configuration / Secrets (Add your specific config files here)
+config.ini
+credentials.json
+client_secret.json
+*.key
